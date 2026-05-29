@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>My Website</h1>
+    </header>
+
+    <main id="app">
+        <form @submit.prevent="add_heading">
+            <select v-model="heading_choices">
+                <option value="h1">h1</option>
+                <option value="h2">h2</option>
+                <option value="h3">h3</option>
+                <option value="h4">h4</option>
+            </select>
+
+            <input
+                v-model="heading_inp"
+                type="text"
+                value="Title"
+                placeholder="Heading text..."
+                required />
+
+          <button type="submit">Add Heading</button>
+        </form>
+
+        <div id="headings_container"></div>
+        <!-- <div ref="headings_container"></div> -->
+    </main>
+
+    <script src="/js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+	"compilerOptions": {
+        "rootDir": "ts",
+        "outDir": "js",
+		"allowJs": true,
+		"checkJs": true,
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler"
+	},
+
+	"vueCompilerOptions": {
+		"target": 99
+	}
+}
